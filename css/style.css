@@ -238,344 +238,1337 @@ body {
   }
 }
 
-/* =========================
-   BUREAU - VERSION PERSONNALISÉE
-========================= */
+/* =====================================================
+   BUREAU - PORTFOLIO
+   DESIGN PROFESSIONNEL + ORIGINAL
+===================================================== */
+
+
+/* =====================================================
+   PAGE
+===================================================== */
 
 .desktop-page.custom-bureau-page {
+
   min-height: 100vh;
+
   display: flex;
   flex-direction: column;
+
   background:
-    linear-gradient(rgba(255,255,255,0.06), rgba(255,255,255,0.06)),
-    url("../assets/images/fo.jpeg") center center / cover no-repeat;
+    linear-gradient(
+      rgba(72, 147, 196, 0.08),
+      rgba(255, 255, 255, 0.04)
+    ),
+    url("../assets/images/fo.jpeg")
+    center center / cover no-repeat;
+
+  overflow: hidden;
 }
 
+
+/* =====================================================
+   CONTENEUR PRINCIPAL
+===================================================== */
+
 .custom-bureau {
+
   position: relative;
+
+  width: 100%;
   min-height: 100vh;
+
   overflow: hidden;
+
   padding: 0;
 }
 
-/* TITRE */
+
+/* =====================================================
+   TITRE PORTFOLIO
+===================================================== */
 
 .custom-bureau-title {
+
   position: absolute;
-  top: 16px;
+
+  top: 25px;
   left: 50%;
+
   transform: translateX(-50%);
-  z-index: 5;
+
   width: 100%;
+
   text-align: center;
+
+  z-index: 20;
+
   pointer-events: none;
 }
 
+
 .custom-bureau-title h1 {
+
   margin: 0;
-  font-family: 'More Sugar', 'Comic Sans MS', cursive;
-  font-size: clamp(4rem, 8vw, 8.8rem);
-  line-height: 1;
+
+  font-family:
+    'More Sugar',
+    'Comic Sans MS',
+    cursive;
+
+  font-size:
+    clamp(
+      4.8rem,
+      8vw,
+      8.5rem
+    );
+
   font-weight: 400;
+
+  line-height: 0.95;
+
+  letter-spacing: 3px;
+
   color: #ffffff;
-  text-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
-  letter-spacing: 2px;
+
+  text-shadow:
+    0 5px 18px
+    rgba(21, 78, 115, 0.22);
 }
 
-/* DOSSIERS */
+
+/* =====================================================
+   PETITE DÉCORATION SOUS LE TITRE
+===================================================== */
+
+.custom-bureau-title::after {
+
+  content: "✦";
+
+  display: block;
+
+  margin-top: 14px;
+
+  color:
+    rgba(255, 255, 255, 0.9);
+
+  font-size: 1.2rem;
+
+  text-shadow:
+    0 3px 10px
+    rgba(0, 50, 90, 0.18);
+}
+
+
+/* =====================================================
+   DOSSIERS
+===================================================== */
 
 .custom-folder {
+
   position: absolute;
-  z-index: 4;
-  text-decoration: none;
-  color: #ffffff;
+
+  z-index: 15;
+
   display: flex;
+
   flex-direction: column;
+
   align-items: center;
-  gap: 8px;
-  transition: transform 0.2s ease;
+
+  gap: 9px;
+
+  text-decoration: none;
+
+  color: #ffffff;
+
+  transition:
+    transform 0.3s ease,
+    filter 0.3s ease;
 }
+
 
 .custom-folder:hover {
-  transform: translateY(-4px) scale(1.03);
+
+  transform:
+    translateY(-8px)
+    scale(1.025);
+
+  filter:
+    drop-shadow(
+      0 15px 25px
+      rgba(0, 45, 80, 0.18)
+    );
 }
 
-.custom-folder-icon {
-  font-size: 7.8rem;
-  line-height: 1;
-  filter: drop-shadow(0 10px 14px rgba(0,0,0,0.14));
-}
 
-.custom-folder-label {
-  font-size: clamp(1.2rem, 2vw, 2rem);
-  font-weight: 400;
-  text-shadow: 0 2px 10px rgba(0,0,0,0.15);
-}
+/* =====================================================
+   POSITIONS DES DOSSIERS
+===================================================== */
 
 .custom-folder-projects {
-  top: 155px;
-  left: 165px;
+
+  top: 170px;
+
+  left: 9%;
 }
+
 
 .custom-folder-formations {
-  top: 155px;
-  right: 150px;
+
+  top: 170px;
+
+  right: 9%;
 }
+
 
 .custom-folder-competences {
-  top: 520px;
-  left: 18px;
+
+  bottom: 95px;
+
+  left: 3%;
 }
+
 
 .custom-folder-contact {
-  top: 540px;
-  right: 26px;
+
+  bottom: 80px;
+
+  right: 3%;
 }
 
-.custom-folder-projects .custom-folder-icon {
-  filter:
-    hue-rotate(70deg)
-    saturate(1.15)
-    brightness(1.02)
-    drop-shadow(0 10px 14px rgba(0,0,0,0.14));
+
+/* =====================================================
+   CARTE DU DOSSIER
+===================================================== */
+
+.folder-card {
+
+  width: 205px;
+
+  padding: 17px;
+
+  border-radius: 22px;
+
+  background:
+    rgba(255, 255, 255, 0.14);
+
+  border:
+    1px solid
+    rgba(255, 255, 255, 0.32);
+
+  backdrop-filter:
+    blur(14px);
+
+  -webkit-backdrop-filter:
+    blur(14px);
+
+  box-shadow:
+    0 15px 35px
+    rgba(0, 45, 80, 0.13);
+
+  transition:
+    background 0.3s ease,
+    box-shadow 0.3s ease;
 }
 
-.custom-folder-formations .custom-folder-icon {
-  filter:
-    hue-rotate(320deg)
-    saturate(0.9)
-    brightness(1.08)
-    drop-shadow(0 10px 14px rgba(0,0,0,0.14));
+
+.custom-folder:hover .folder-card {
+
+  background:
+    rgba(255, 255, 255, 0.22);
+
+  box-shadow:
+    0 22px 42px
+    rgba(0, 45, 80, 0.19);
 }
 
-.custom-folder-competences .custom-folder-icon {
-  filter:
-    hue-rotate(155deg)
-    saturate(0.75)
-    brightness(1.03)
-    drop-shadow(0 10px 14px rgba(0,0,0,0.14));
+
+/* =====================================================
+   ICÔNE DU DOSSIER
+===================================================== */
+
+.folder-icon {
+
+  position: relative;
+
+  width: 84px;
+  height: 64px;
+
+  margin-bottom: 13px;
+
+  border-radius:
+    8px 12px 12px 12px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  box-shadow:
+    0 10px 20px
+    rgba(0, 0, 0, 0.14);
 }
 
-.custom-folder-contact .custom-folder-icon {
-  filter:
-    hue-rotate(245deg)
-    saturate(0.7)
-    brightness(1.12)
-    drop-shadow(0 10px 14px rgba(0,0,0,0.14));
+
+/* petite languette du dossier */
+
+.folder-icon::before {
+
+  content: "";
+
+  position: absolute;
+
+  top: -9px;
+  left: 0;
+
+  width: 35px;
+  height: 15px;
+
+  border-radius:
+    7px 7px 0 0;
+
+  background: inherit;
 }
 
-/* CARTE PRINCIPALE */
+
+/* symbole */
+
+.folder-icon span {
+
+  position: relative;
+
+  z-index: 2;
+
+  color:
+    rgba(255, 255, 255, 0.95);
+
+  font-size: 1.65rem;
+
+  font-weight: 400;
+}
+
+
+/* =====================================================
+   COULEURS DES DOSSIERS
+===================================================== */
+
+.folder-green {
+
+  background:
+    linear-gradient(
+      135deg,
+      #57ef6a,
+      #38d76b
+    );
+}
+
+
+.folder-peach {
+
+  background:
+    linear-gradient(
+      135deg,
+      #ffc19d,
+      #f29178
+    );
+}
+
+
+.folder-blue {
+
+  background:
+    linear-gradient(
+      135deg,
+      #76d9ef,
+      #45b9dc
+    );
+}
+
+
+.folder-pink {
+
+  background:
+    linear-gradient(
+      135deg,
+      #f0a2ed,
+      #d879df
+    );
+}
+
+
+/* =====================================================
+   TEXTE DES DOSSIERS
+===================================================== */
+
+.folder-info {
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  gap: 12px;
+}
+
+
+.folder-label {
+
+  color: #ffffff;
+
+  font-size: 1.05rem;
+
+  font-weight: 600;
+
+  letter-spacing: 0.01em;
+
+  text-shadow:
+    0 2px 8px
+    rgba(0, 0, 0, 0.16);
+}
+
+
+.folder-arrow {
+
+  color: #ffffff;
+
+  font-size: 1.15rem;
+
+  opacity: 0.75;
+
+  transition:
+    transform 0.25s ease;
+}
+
+
+.custom-folder:hover .folder-arrow {
+
+  transform:
+    translateX(5px);
+
+}
+
+
+/* =====================================================
+   CARTE CENTRALE
+===================================================== */
 
 .custom-about-card {
+
   position: absolute;
+
   left: 50%;
-  bottom: 0;
-  transform: translateX(-50%);
-  width: min(930px, 82vw);
+  bottom: 42px;
+
+  transform:
+    translateX(-50%);
+
+  width:
+    min(
+      920px,
+      62vw
+    );
+
   min-height: 390px;
-  background: #79A7C6;
-  border-radius: 92px 92px 0 0;
-  padding: 32px 34px 22px;
-  display: grid;
-  grid-template-columns: 315px 1fr;
-  gap: 22px;
-  box-shadow: 0 -8px 20px rgba(0,0,0,0.08);
-  z-index: 3;
+
+  padding:
+    55px
+    55px
+    42px
+    300px;
+
+  border-radius: 38px;
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 0.35),
+      rgba(255, 255, 255, 0.15)
+    );
+
+  border:
+    1px solid
+    rgba(255, 255, 255, 0.45);
+
+  backdrop-filter:
+    blur(22px);
+
+  -webkit-backdrop-filter:
+    blur(22px);
+
+  box-shadow:
+    0 25px 70px
+    rgba(0, 48, 88, 0.20);
+
+  z-index: 10;
 }
 
-/* PHOTO */
+
+/* reflet */
+
+.custom-about-card::before {
+
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  border-radius: inherit;
+
+  background:
+    linear-gradient(
+      120deg,
+      rgba(255,255,255,0.20),
+      transparent 45%
+    );
+
+  pointer-events: none;
+}
+
+
+/* =====================================================
+   PHOTO
+===================================================== */
 
 .custom-photo-wrap {
-  position: relative;
-  display: flex;
-  align-items: flex-start;
-  justify-content: center;
+
+  position: absolute;
+
+  left: -82px;
+  top: 50%;
+
+  transform:
+    translateY(-50%);
+
+  z-index: 4;
 }
+
 
 .custom-photo-ring {
-  width: 275px;
-  height: 275px;
+
+  width: 250px;
+  height: 250px;
+
+  padding: 9px;
+
   border-radius: 50%;
-  background: #79A7C6;
-  padding: 22px;
-  margin-top: -136px;
-  box-shadow: 0 12px 28px rgba(0,0,0,0.10);
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(255,255,255,0.9),
+      rgba(116,190,220,0.58)
+    );
+
+  box-shadow:
+    0 18px 45px
+    rgba(0, 40, 80, 0.22);
 }
+
 
 .custom-photo {
+
   width: 100%;
   height: 100%;
-  border-radius: 30%;
-  object-fit: cover;
+
   display: block;
+
+  object-fit: cover;
+
+  border-radius: 50%;
+
+  border:
+    4px solid
+    rgba(255,255,255,0.82);
 }
 
-/* TEXTE */
+
+/* =====================================================
+   CONTENU DE LA CARTE
+===================================================== */
 
 .custom-about-content {
-  padding-top: 10px;
-  text-align: center;
+
+  position: relative;
+
+  z-index: 3;
+
+  text-align: left;
 }
+
+
+/* petit titre */
+
+.about-kicker {
+
+  display: block;
+
+  margin-bottom: 10px;
+
+  color:
+    rgba(255,255,255,0.78);
+
+  font-size: 0.72rem;
+
+  font-weight: 700;
+
+  letter-spacing: 0.19em;
+}
+
+
+/* prénom */
 
 .custom-about-content h2 {
-  margin: 0 0 14px;
-  font-size: clamp(2.8rem, 4.3vw, 4.2rem);
+
+  margin: 0;
+
+  color: #ffffff;
+
+  font-size:
+    clamp(
+      2.6rem,
+      4vw,
+      4rem
+    );
+
+  font-weight: 700;
+
   line-height: 1;
-  font-weight: 800;
-  color: #000000;
-  letter-spacing: 5px;
+
+  letter-spacing:
+    -0.035em;
 }
+
 
 .custom-about-content h2 span {
-  color: #f5f5f5;
+
+  font-family:
+    'More Sugar',
+    cursive;
+
+  font-weight: 400;
+
+  color:
+    #e2f8ff;
+
+  letter-spacing: 0;
 }
 
-.custom-about-content p {
-  margin: 0 0 18px;
-  font-size: clamp(1rem, 1.35vw, 1.18rem);
-  line-height: 1.5;
+
+/* séparation */
+
+.about-line {
+
+  width: 68px;
+  height: 3px;
+
+  margin:
+    18px 0 20px;
+
+  border-radius: 999px;
+
+  background:
+    rgba(255,255,255,0.78);
+}
+
+
+/* texte principal */
+
+.about-main-text {
+
+  max-width: 520px;
+
+  margin:
+    0 0 14px;
+
   color: #ffffff;
-  max-width: 500px;
-  margin-left: auto;
-  margin-right: auto;
+
+  font-size: 1.02rem;
+
+  line-height: 1.7;
+
+  font-weight: 500;
 }
 
-/* BAS */
 
-.custom-bottom-row {
-  width: 100%;
-  display: grid;
-  grid-template-columns:  auto 1fr;
-  align-items: center;
-  gap: 34px;
-  margin-top: 22px;
-  
+/* texte secondaire */
+
+.about-secondary-text {
+
+  max-width: 520px;
+
+  margin:
+    0 0 27px;
+
+  color:
+    rgba(255,255,255,0.82);
+
+  font-size: 0.92rem;
+
+  line-height: 1.65;
 }
 
-.custom-social-bubbles {
-  display: flex;
-  align-items: center;
-  justify-content: flex-start;
-  gap: 18px;
-  justify-self: start;
-}
 
-.custom-round-btn {
-  width: 96px;
-  height: 96px;
-  border-radius: 50%;
-  border: none;
-  background: #8eab42;
-  box-shadow:
-    inset 0 -4px 0 rgba(0,0,0,0.08),
-    0 8px 16px rgba(0,0,0,0.08);
-  cursor: pointer;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  overflow: hidden;
-}
-
-.custom-round-btn:hover {
-  transform: translateY(-3px);
-  box-shadow:
-    inset 0 -4px 0 rgba(0,0,0,0.08),
-    0 12px 22px rgba(0,0,0,0.12);
-}
-
-.custom-round-btn img {
-  width: 58%;
-  height: 58%;
-  object-fit: contain;
-  display: block;
-}
+/* =====================================================
+   BOUTONS
+===================================================== */
 
 .custom-action-buttons {
+
   display: flex;
+
   align-items: center;
-  justify-content: flex-start;
-  gap: 22px;
+
+  gap: 13px;
+
   flex-wrap: wrap;
-  justify-self: start;
-}
-.kawaii-about-text {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: flex-start;
-  min-height: 100%;
-  padding-bottom: 1.2rem;
-}
-
-.kawaii-about-text h3,
-.kawaii-about-text p {
-  width: 100%;
-  text-align: center;
-}
-
-.custom-bottom-row {
-  grid-template-columns: 1fr;
-  row-gap: 18px;
-
 }
 
 
 .custom-pill-btn {
-  min-width: 220px;
-  height: 74px;
-  padding: 0 26px;
-  border-radius: 999px;
-  background: #4f8bd8;
-  color: #111111;
-  text-decoration: none;
-  border: none;
-  box-shadow:
-    inset 0 -4px 0 rgba(0,0,0,0.08),
-    0 8px 16px rgba(0,0,0,0.08);
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+  min-height: 51px;
+
+  padding:
+    0 21px;
+
   display: inline-flex;
+
   align-items: center;
+
   justify-content: center;
-  font-size: 1.05rem;
-  font-weight: 500;
-  text-align: center;
-  white-space: nowrap;
+
+  gap: 8px;
+
+  border-radius: 999px;
+
+  text-decoration: none;
+
+  font-size: 0.88rem;
+
+  font-weight: 600;
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    background 0.25s ease;
 }
+
 
 .custom-pill-btn:hover {
-  transform: translateY(-2px);
-  box-shadow:
-    inset 0 -4px 0 rgba(0,0,0,0.08),
-    0 12px 20px rgba(0,0,0,0.12);
+
+  transform:
+    translateY(-3px);
 }
 
-/* TOAST */
+
+/* bouton CV */
+
+.primary-btn {
+
+  color: #ffffff;
+
+  background:
+    #246bb8;
+
+  box-shadow:
+    0 10px 25px
+    rgba(25, 91, 160, 0.28);
+}
+
+
+.primary-btn:hover {
+
+  background:
+    #195d9f;
+
+  box-shadow:
+    0 15px 30px
+    rgba(25, 91, 160, 0.34);
+}
+
+
+/* bouton projets */
+
+.secondary-btn {
+
+  color:
+    #194e76;
+
+  background:
+    rgba(255,255,255,0.80);
+
+  border:
+    1px solid
+    rgba(255,255,255,0.68);
+
+  box-shadow:
+    0 8px 20px
+    rgba(0,50,90,0.10);
+}
+
+
+.secondary-btn:hover {
+
+  background:
+    rgba(255,255,255,0.96);
+}
+
+
+/* =====================================================
+   TOAST
+===================================================== */
 
 .desktop-toast {
+
   position: fixed;
+
   left: 50%;
   bottom: 24px;
-  transform: translateX(-50%);
-  background: rgba(18, 18, 18, 0.92);
-  color: white;
-  padding: 0.8rem 1rem;
-  border-radius: 999px;
-  font-size: 0.95rem;
-  opacity: 0;
-  pointer-events: none;
-  transition: opacity 0.25s ease;
+
+  transform:
+    translateX(-50%);
+
   z-index: 100;
+
+  padding:
+    0.8rem
+    1rem;
+
+  border-radius: 999px;
+
+  background:
+    rgba(18,18,18,0.92);
+
+  color: #ffffff;
+
+  font-size: 0.9rem;
+
+  opacity: 0;
+
+  pointer-events: none;
+
+  transition:
+    opacity 0.25s ease;
 }
+
 
 .desktop-toast.visible {
+
   opacity: 1;
+
 }
+
+
+/* =====================================================
+   DOCK
+===================================================== */
 
 .dock-bar {
+
   display: none;
+
 }
 
+
+/* =====================================================
+   TABLETTE
+===================================================== */
+
+@media (max-width: 1100px) {
+
+  .custom-folder-projects {
+    left: 5%;
+  }
+
+  .custom-folder-formations {
+    right: 5%;
+  }
+
+  .custom-folder-competences {
+    left: 2%;
+  }
+
+  .custom-folder-contact {
+    right: 2%;
+  }
+
+
+  .custom-about-card {
+
+    width:
+      min(
+        760px,
+        70vw
+      );
+
+    padding-left: 235px;
+
+  }
+
+
+  .custom-photo-wrap {
+
+    left: -70px;
+
+  }
+
+
+  .custom-photo-ring {
+
+    width: 210px;
+    height: 210px;
+
+  }
+
+
+  .folder-card {
+
+    width: 175px;
+
+  }
+
+}
+
+
+/* =====================================================
+   PETITE TABLETTE
+===================================================== */
+
+@media (max-width: 850px) {
+
+  .custom-bureau-title h1 {
+
+    font-size: 5.8rem;
+
+  }
+
+
+  .custom-folder-projects {
+
+    top: 150px;
+    left: 25px;
+
+  }
+
+
+  .custom-folder-formations {
+
+    top: 150px;
+    right: 25px;
+
+  }
+
+
+  .custom-folder-competences {
+
+    bottom: 60px;
+    left: 15px;
+
+  }
+
+
+  .custom-folder-contact {
+
+    bottom: 60px;
+    right: 15px;
+
+  }
+
+
+  .custom-about-card {
+
+    width: 72vw;
+
+    min-height: 350px;
+
+    padding:
+      45px
+      35px
+      35px
+      210px;
+
+  }
+
+
+  .custom-photo-wrap {
+
+    left: -65px;
+
+  }
+
+
+  .custom-photo-ring {
+
+    width: 190px;
+    height: 190px;
+
+  }
+
+
+  .custom-about-content h2 {
+
+    font-size: 2.7rem;
+
+  }
+
+
+  .about-main-text {
+
+    font-size: 0.95rem;
+
+  }
+
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 700px) {
+
+  .desktop-page.custom-bureau-page {
+
+    min-height: 100vh;
+
+    overflow-y: auto;
+
+  }
+
+
+  .custom-bureau {
+
+    min-height: 100vh;
+
+    overflow-y: auto;
+
+    padding-bottom: 30px;
+
+  }
+
+
+  /* titre */
+
+  .custom-bureau-title {
+
+    position: relative;
+
+    top: auto;
+
+    left: auto;
+
+    transform: none;
+
+    padding-top: 25px;
+
+  }
+
+
+  .custom-bureau-title h1 {
+
+    font-size: 4rem;
+
+  }
+
+
+  .custom-bureau-title::after {
+
+    margin-top: 10px;
+
+  }
+
+
+  /* dossiers */
+
+  .custom-folder {
+
+    position: absolute;
+
+  }
+
+
+  .custom-folder-projects {
+
+    top: 135px;
+    left: 15px;
+
+  }
+
+
+  .custom-folder-formations {
+
+    top: 135px;
+    right: 15px;
+
+  }
+
+
+  .custom-folder-competences {
+
+    top: 270px;
+    bottom: auto;
+    left: 15px;
+
+  }
+
+
+  .custom-folder-contact {
+
+    top: 270px;
+    bottom: auto;
+    right: 15px;
+
+  }
+
+
+  .folder-card {
+
+    width: 135px;
+
+    padding: 11px;
+
+    border-radius: 18px;
+
+  }
+
+
+  .folder-icon {
+
+    width: 60px;
+    height: 46px;
+
+    margin-bottom: 10px;
+
+  }
+
+
+  .folder-icon span {
+
+    font-size: 1.35rem;
+
+  }
+
+
+  .folder-label {
+
+    font-size: 0.82rem;
+
+  }
+
+
+  .folder-arrow {
+
+    font-size: 1rem;
+
+  }
+
+
+  /* carte */
+
+  .custom-about-card {
+
+    position: relative;
+
+    left: auto;
+    bottom: auto;
+
+    transform: none;
+
+    width:
+      calc(100% - 28px);
+
+    margin:
+      190px auto 0;
+
+    min-height: auto;
+
+    padding:
+      105px
+      22px
+      28px;
+
+    border-radius: 32px;
+
+  }
+
+
+  /* photo */
+
+  .custom-photo-wrap {
+
+    left: 50%;
+    top: -68px;
+
+    transform:
+      translateX(-50%);
+
+  }
+
+
+  .custom-photo-ring {
+
+    width: 145px;
+    height: 145px;
+
+    padding: 7px;
+
+  }
+
+
+  /* texte */
+
+  .custom-about-content {
+
+    text-align: center;
+
+  }
+
+
+  .about-kicker {
+
+    font-size: 0.62rem;
+
+    letter-spacing:
+      0.14em;
+
+  }
+
+
+  .custom-about-content h2 {
+
+    font-size: 2.65rem;
+
+  }
+
+
+  .about-line {
+
+    margin:
+      16px auto;
+
+  }
+
+
+  .about-main-text {
+
+    font-size: 0.93rem;
+
+    line-height: 1.65;
+
+  }
+
+
+  .about-secondary-text {
+
+    font-size: 0.87rem;
+
+  }
+
+
+  /* boutons */
+
+  .custom-action-buttons {
+
+    justify-content: center;
+
+    width: 100%;
+
+  }
+
+
+  .custom-pill-btn {
+
+    width: 100%;
+
+    min-height: 50px;
+
+  }
+
+}
+
+
+/* =====================================================
+   TRÈS PETITS ÉCRANS
+===================================================== */
+
+@media (max-width: 420px) {
+
+  .custom-bureau-title h1 {
+
+    font-size: 3.3rem;
+
+  }
+
+
+  .custom-folder-projects,
+  .custom-folder-formations {
+
+    top: 120px;
+
+  }
+
+
+  .custom-folder-competences,
+  .custom-folder-contact {
+
+    top: 250px;
+
+  }
+
+
+  .folder-card {
+
+    width: 120px;
+
+  }
+
+
+  .folder-label {
+
+    font-size: 0.76rem;
+
+  }
+
+
+  .custom-about-card {
+
+    margin-top: 175px;
+
+    padding:
+      95px
+      18px
+      24px;
+
+  }
+
+
+  .custom-about-content h2 {
+
+    font-size: 2.25rem;
+
+  }
+
+}
+
+
+/* =====================================================
+   ACCESSIBILITÉ
+===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .custom-folder,
+  .custom-pill-btn,
+  .folder-arrow {
+
+    transition: none;
+
+  }
+
+}
 /* =========================
    PAGES SIMPLES / PLACEHOLDER
 ========================= */
