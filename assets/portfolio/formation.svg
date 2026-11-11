@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Des livres et des plantes près d'une fenêtre ensoleillée">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#cfe7c5"/><stop offset="1" stop-color="#ffefba"/></linearGradient><linearGradient id="sky" x2=".2" y2="1"><stop stop-color="#91bde7"/><stop offset="1" stop-color="#f6d5de"/></linearGradient></defs>
+<rect width="600" height="450" fill="url(#bg)"/><rect x="103" y="30" width="397" height="304" rx="24" fill="#fff5df"/>
+<rect x="128" y="50" width="344" height="255" rx="8" fill="url(#sky)"/>
+<path d="M128 209q76-68 160-10t184 0v104H128Z" fill="#b2d6bb"/><path d="M128 260q92-53 180-5t164-2v52H128Z" fill="#91c0a9"/>
+<g fill="#fff4fc" opacity=".76"><ellipse cx="221" cy="118" rx="58" ry="20"/><ellipse cx="256" cy="105" rx="41" ry="21"/><ellipse cx="384" cy="142" rx="48" ry="15"/></g>
+<path d="M302 54v251M132 167h338" stroke="#fff5df" stroke-width="17"/>
+<path d="M0 338h600v112H0Z" fill="#e7c7ac"/><rect y="328" width="600" height="25" rx="8" fill="#ffe8d0"/>
+<g transform="translate(120 232) rotate(-4 140 100)">
+<rect x="10" y="128" width="317" height="49" rx="9" fill="#e7b7dc" stroke="#fff3fb" stroke-width="5"/><path d="M47 137v30M292 137v30" stroke="#b985b7" stroke-width="5"/>
+<rect x="35" y="79" width="274" height="50" rx="8" fill="#7dbcb2" stroke="#f4f8eb" stroke-width="5"/><path d="M64 87v34M280 87v34" stroke="#d1f0e3" stroke-width="5"/>
+<rect x="58" y="30" width="229" height="52" rx="8" fill="#f5b6a7" stroke="#ffede3" stroke-width="5"/><path d="M88 39v35M259 39v35" stroke="#ffe3d7" stroke-width="5"/>
+</g>
+<rect x="462" y="299" width="62" height="52" rx="5" fill="#e6a7a8"/><ellipse cx="493" cy="298" rx="35" ry="12" fill="#ffe0c6"/>
+<path d="M493 303q-56-42-46-105 38 7 47 50 6-61 42-83 21 44-25 91 32-28 67-16-19 55-85 63Z" fill="#78af89"/><path d="M493 303q1-76 27-121" fill="none" stroke="#497858" stroke-width="5"/>
+<g fill="#fef3cd"><path d="m64 82 5 19 19 5-19 5-5 19-5-19-19-5 19-5Z"/></g>
+</svg>

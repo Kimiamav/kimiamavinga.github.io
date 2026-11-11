@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Un ordinateur devant un ciel rose au coucher du soleil">
+<defs><linearGradient id="sky" x2=".4" y2="1"><stop stop-color="#62469d"/><stop offset=".52" stop-color="#ed8bb5"/><stop offset="1" stop-color="#ffd7ac"/></linearGradient><linearGradient id="mon" x2="1" y2="1"><stop stop-color="#ecd7f7"/><stop offset="1" stop-color="#ffc8e0"/></linearGradient><linearGradient id="screen" x2="1" y2="1"><stop stop-color="#4c498c"/><stop offset="1" stop-color="#c464bc"/></linearGradient><filter id="b"><feGaussianBlur stdDeviation="10"/></filter></defs>
+<rect width="600" height="450" fill="url(#sky)"/><circle cx="454" cy="132" r="83" fill="#fff1ba" opacity=".85" filter="url(#b)"/>
+<path d="M0 173q75-34 140 0t147 0t139 0t174 0" fill="none" stroke="#fff4fa" stroke-width="30" stroke-linecap="round" opacity=".3"/>
+<path d="M0 325V215h48v57h31v-95h73v95h24v-57h54v63h27v-92h64v86h20v-64h44v80h36v-120h55v104h26V234h98v91Z" fill="#443e73" opacity=".63"/>
+<path d="M0 330V282h77v32h39v-64h57v64h26v-43h60v44h45v-58h80v62h41v-43h72v48h103v126H0Z" fill="#3c3968" opacity=".8"/>
+<rect x="0" y="348" width="600" height="102" fill="#b886b3"/><path d="M0 363h600" stroke="#efbdd4" stroke-width="13"/>
+<rect x="177" y="132" width="279" height="218" rx="19" fill="url(#mon)" stroke="#fff0fc" stroke-width="8"/>
+<rect x="196" y="153" width="241" height="166" rx="8" fill="url(#screen)"/>
+<circle cx="330" cy="213" r="37" fill="#ffb5cd" opacity=".5"/><path d="m197 288 84-56 56 19 99-69v136H197Z" fill="#ff9dcc" opacity=".42"/>
+<path d="M214 173h80M214 193h60M214 213h100M214 234h54" stroke="#b2e5f5" stroke-width="9" stroke-linecap="round" opacity=".7"/>
+<rect x="290" y="348" width="50" height="23" fill="#f4d9ec"/><path d="M242 383h148l-18-14H260Z" fill="#f8e4f2"/>
+<path d="M145 382h343l32 45H110Z" fill="#ffe8f2" stroke="#d1a1c8" stroke-width="5"/>
+<g stroke="#d98dbd" stroke-width="3" opacity=".8"><path d="M139 395h343M120 410h382"/></g>
+<g fill="#fff9df"><path d="m88 102 5 18 18 5-18 5-5 18-5-18-18-5 18-5Z"/><path d="m523 71 4 13 13 4-13 4-4 13-4-13-13-4 13-4Z"/></g>
+</svg>

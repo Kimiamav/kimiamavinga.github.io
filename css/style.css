@@ -3198,3 +3198,5 @@ body {
   object-fit: cover;
   display: block;
 }
+/* Ajustements de clarté de la page contact */
+.contact-form-hint{font-size:.82rem;opacity:.72;line-height:1.5;margin:14px 4px 0}.direct-contact-link{display:inline-flex;align-items:center;justify-content:center;padding:15px 20px;border-radius:999px;background:#1854c0;color:#fff;font-weight:700;text-decoration:none}.direct-contact-link:hover{background:#0e367c}

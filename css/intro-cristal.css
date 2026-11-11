@@ -1,0 +1,47 @@
+/* Écran d’entrée — cristal bleu animé du portfolio de Kimia */
+:root{--royal:#014BAA;--navy:#000080;--cream:#F8F3F0;--smoke:#F5F5F5;--yellow:#FFD014}
+*{box-sizing:border-box}
+html{height:100%;scroll-behavior:smooth}
+body{margin:0;min-height:100%;font-family:'DM Sans',Arial,sans-serif;color:var(--navy);background:#eaf2ff;overflow-x:hidden}
+a{color:inherit}
+body::before{content:"";position:fixed;inset:0;background:linear-gradient(135deg,rgba(248,243,240,.58),rgba(226,239,255,.32) 43%,rgba(219,232,250,.53)),url('../assets/portfolio/fond-brume-bleue.png') center / cover no-repeat;z-index:-3}
+body::after{content:"";position:fixed;inset:0;background:radial-gradient(ellipse 50% 40% at 50% 50%,rgba(255,255,255,.85),transparent 80%);z-index:-2;pointer-events:none}
+.background-glow{position:fixed;width:38vw;height:38vw;max-width:540px;max-height:540px;border-radius:50%;filter:blur(95px);z-index:-1;opacity:.5;pointer-events:none}
+.background-glow--one{left:-14%;top:-22%;background:#80aef1}
+.background-glow--two{right:-13%;bottom:-20%;background:#ffffff}
+.entry{min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:clamp(25px,5vh,46px) 18px 18px;position:relative;isolation:isolate;text-align:center}
+.entry-content{width:min(100%,740px);margin:auto;display:flex;flex-direction:column;align-items:center}
+.eyebrow{display:inline-block;margin:0 0 10px;padding:9px 19px;border-radius:100px;letter-spacing:.2em;font-size:clamp(9px,1vw,12px);font-weight:800;color:#014baa;background:rgba(255,255,255,.65);border:1px solid #fff;box-shadow:0 8px 25px #3358850d}
+h1{font-family:'Fredoka',sans-serif;line-height:1.12;font-size:clamp(31px,4.2vw,53px);letter-spacing:-.045em;font-weight:600;margin:9px 0 9px;color:#002b80}
+.period{color:var(--yellow)}
+.introduction{font-size:clamp(14px,1.2vw,17px);margin:0;line-height:1.55;color:#47658f}
+.crystal-button{display:grid;place-items:center;position:relative;isolation:isolate;width:clamp(220px,32vw,330px);height:clamp(270px,42vw,380px);margin:20px 0 3px;border-radius:35%;text-decoration:none;cursor:pointer;-webkit-tap-highlight-color:transparent;outline-offset:7px}
+.crystal-button:focus-visible{outline:3px solid var(--royal)}
+.crystal-button::before{content:"";position:absolute;inset:12% 8%;background:radial-gradient(ellipse,rgba(90,176,250,.42),transparent 66%);filter:blur(29px);z-index:-1;animation:ambient-pulse 3.7s ease-in-out infinite}
+.plumbob{width:100%;height:100%;overflow:visible;filter:drop-shadow(0 21px 20px rgba(7,56,141,.27)) drop-shadow(0 0 16px rgba(48,146,255,.28));animation:crystal-hover 3.7s ease-in-out infinite;transform-origin:center;transition:filter .3s}
+.crystal-button:hover .plumbob,.crystal-button:focus-visible .plumbob{filter:drop-shadow(0 25px 23px rgba(7,56,141,.35)) drop-shadow(0 0 23px rgba(43,169,255,.65))}
+.crystal-ring{position:absolute;z-index:-1;width:57%;height:54%;border-radius:50%;border:1px solid rgba(0,113,230,.26);box-shadow:0 0 0 17px rgba(255,255,255,.18),0 0 0 42px rgba(236,247,255,.14);opacity:.75;transform:scale(.9);animation:ring-breathe 3.7s ease-in-out infinite}
+.crystal-spark{position:absolute;color:#1e7fda;pointer-events:none;line-height:1;animation:twinkle 3.6s ease-in-out infinite}
+.crystal-spark--one{top:15%;left:5%;font-size:32px}.crystal-spark--two{right:1%;top:39%;color:var(--yellow);font-size:27px;animation-delay:1s}.crystal-spark--three{left:6%;bottom:17%;font-size:23px;animation-delay:1.9s}
+.entry-hint{color:var(--navy);font-weight:800;font-size:15px;letter-spacing:.01em;margin:0 0 9px}
+.entry-hint span{display:inline-block;transition:transform .2s}.crystal-button:hover~.entry-hint span{transform:translate(3px,-3px)}
+.text-link{font-size:12px;color:#5277ac;text-decoration:underline;text-decoration-color:#8ba8d0;text-underline-offset:3px}
+.text-link:hover{color:var(--royal)}
+.entry-footer{font-size:11px;letter-spacing:.16em;font-weight:800;color:#4a77ad;opacity:.75;margin:30px auto 0}
+.entry-footer span{color:#e5b508;padding:0 10px}
+.transition-wash{position:fixed;inset:0;background:radial-gradient(circle at 50% 50%,rgba(245,253,255,1) 0%,rgba(143,204,255,.94) 32%,#014baa 100%);opacity:0;pointer-events:none;z-index:5;transition:opacity .46s ease .49s}
+body.is-activating .plumbob{animation:crystal-activate .95s cubic-bezier(.34,.07,.3,1) forwards;filter:drop-shadow(0 0 40px #70d8ff) brightness(1.3)}
+body.is-activating .crystal-ring{animation:shockwave .75s ease-out forwards}
+body.is-activating .crystal-spark{animation:spark-out .85s ease-out forwards}
+body.is-activating .entry-hint,body.is-activating h1,body.is-activating .introduction,body.is-activating .eyebrow,body.is-activating .text-link,body.is-activating .entry-footer{opacity:0;transition:opacity .3s ease}
+body.is-activating .transition-wash{opacity:1}
+@keyframes crystal-hover{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-12px) rotate(1deg)}}
+@keyframes ambient-pulse{0%,100%{opacity:.5;transform:scale(.88)}50%{opacity:1;transform:scale(1.2)}}
+@keyframes ring-breathe{0%,100%{transform:scale(.87);opacity:.36}50%{transform:scale(1.1);opacity:.9}}
+@keyframes twinkle{0%,100%{opacity:.26;transform:scale(.7) rotate(-15deg)}50%{opacity:1;transform:scale(1.12) rotate(12deg)}}
+@keyframes crystal-activate{0%{transform:translateY(-3px) scale(1) rotate(-1deg)}24%{transform:translateY(0) scale(.86) rotate(0)}48%{transform:translateY(-18px) scale(1.13) rotate(4deg)}100%{transform:translateY(-8px) scale(3.6) rotate(16deg);opacity:0}}
+@keyframes shockwave{0%{transform:scale(1);opacity:.85}100%{transform:scale(3.6);opacity:0}}
+@keyframes spark-out{100%{opacity:0;transform:scale(3)}}
+@media(max-height:720px){.entry{padding-top:12px}.crystal-button{width:clamp(170px,26vh,265px);height:clamp(210px,37vh,315px);margin:8px 0}h1{font-size:clamp(27px,4vh,42px)}.entry-footer{margin-top:13px}}
+@media(max-width:480px){.eyebrow{letter-spacing:.1em;font-size:9px;padding:9px 12px}.entry{padding:23px 12px 15px}h1{font-size:34px}.introduction{font-size:14px;max-width:310px}.crystal-button{width:clamp(230px,67vw,300px);height:clamp(275px,76vw,340px);margin:11px 0 0}.entry-footer{font-size:9px;letter-spacing:.08em}.entry-footer span{padding:0 4px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}

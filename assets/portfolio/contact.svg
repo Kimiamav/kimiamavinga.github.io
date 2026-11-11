@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Un téléphone vintage rose sur fond lilas">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#e0c4f4"/><stop offset="1" stop-color="#ffe0d3"/></linearGradient><linearGradient id="phone" x2="1" y2="1"><stop stop-color="#ffa9cb"/><stop offset=".6" stop-color="#ee7fa8"/><stop offset="1" stop-color="#db6498"/></linearGradient><filter id="shadow"><feGaussianBlur stdDeviation="12"/></filter></defs>
+<rect width="600" height="450" fill="url(#bg)"/>
+<path d="M0 123q90-91 189-38t194 12t217-6v140q-93 94-202 23T188 219T0 255Z" fill="#fff4fd" opacity=".3"/>
+<ellipse cx="305" cy="365" rx="230" ry="42" fill="#aa85af" opacity=".25" filter="url(#shadow)"/>
+<path d="M173 223q12-59 131-64t142 64l35 118q8 28-22 33H150q-37-2-22-36Z" fill="url(#phone)" stroke="#ffdce9" stroke-width="8"/>
+<path d="M185 157q-27-40 18-72 31-22 94-22 91-2 125 32 29 30 10 63l-37 23q-25-10-28-35-78-23-142 3-3 24-32 32Z" fill="url(#phone)" stroke="#ffd9e8" stroke-width="9"/>
+<path d="M202 122q100-37 195 4" fill="none" stroke="#ffd4df" stroke-width="12" stroke-linecap="round"/>
+<ellipse cx="301" cy="282" rx="94" ry="80" fill="#ffe9ed" stroke="#d978a9" stroke-width="10"/>
+<ellipse cx="301" cy="282" rx="63" ry="55" fill="#ffc1d8" stroke="#d786ab" stroke-width="5"/>
+<g fill="#fff8fa" stroke="#e3a0bf" stroke-width="3"><circle cx="300" cy="248" r="10"/><circle cx="267" cy="262" r="10"/><circle cx="333" cy="262" r="10"/><circle cx="260" cy="295" r="10"/><circle cx="341" cy="295" r="10"/><circle cx="274" cy="318" r="10"/><circle cx="325" cy="318" r="10"/></g>
+<ellipse cx="301" cy="285" rx="21" ry="17" fill="#e392b6"/>
+<path d="M459 331q75-16 71 45t-48 30" fill="none" stroke="#d77ca9" stroke-width="12" stroke-linecap="round"/>
+<g fill="#fff3fc"><path d="m107 104 7 25 25 7-25 7-7 25-7-25-25-7 25-7Z"/><path d="m500 93 5 19 19 5-19 5-5 19-5-19-19-5 19-5Z"/></g>
+<path d="M475 171c-7-16-35-13-35 8 0 19 35 36 35 36s35-17 35-36c0-21-28-24-35-8Z" fill="#f09bbf"/>
+</svg>
